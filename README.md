@@ -18,5 +18,5 @@ Je recherche actuellement une **alternance à Paris** dans les domaines **Data /
 ## Langues & Contact
 - **Langues :** Italien (langue maternelle) · Anglais (C1, courant) · Français (B2, professionnel)
 - **Localisation :** Paris (13e), France
-- **LinkedIn :** [linkedin.com/in/pape-gallo-diaw](https://linkedin.com/in/pape-gallo-diaw)
+- **LinkedIn :** [[linkedin.com/in/pape-gallo-diaw-diaw-606a2bb3/](https://www.linkedin.com/in/pape-gallo-diaw-606a2bb3/)]([https://linkedin.com/in/pape-gallo-diaw-diaw-606a2bb3/](https://www.linkedin.com/in/pape-gallo-diaw-606a2bb3/))
 - **Email :** papediaw272@gmail.com
